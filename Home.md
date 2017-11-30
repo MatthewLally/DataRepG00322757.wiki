@@ -18,5 +18,5 @@
 ## Here is the stars update form , which is the create form populated with the data of your chosen star
 
 <img src='https://i.imgur.com/g8z7L73.png' />
-## You cannot delete a star, director, or genre when a movie they are referenced too still exists, one you have done this you may delete the star
+You cannot delete a star, director, or genre when a movie they are referenced too still exists, one you have done this you may delete the star
 

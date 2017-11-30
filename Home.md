@@ -3,4 +3,5 @@
 ## Next open a command prompt window in the folder where the project is saved 
 ## Run npm install 
 ## After this run the command nodemon and navigate to localhost:3000
-## You should see this screen ![Home Page](https://ibb.co/dQV25G)
+## You should see this screen 
+<img src='https://i.imgur.com/vElS84a.png' />
